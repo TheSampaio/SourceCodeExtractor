@@ -7,7 +7,7 @@ Source Code Extractor was designed to simplify the process of sharing project co
 ![Source Code Extractor Showcase](.github/images/showcase-source-code-extractor.jpg)
 
 
-## ✨ Why Use It?
+## ✨ Overview
 
 When working with AI assistants, providing accurate project context is essential.
 
@@ -22,51 +22,20 @@ Source Code Extractor helps you:
 
 ## 🚀 Features
 
-### Visual Interface
+* **Visual interface**: a simple desktop GUI for selecting projects and configuring extraction rules.
+* **Smart file filtering**: built-in support for common development file types (`.cs`, `.css`, `.html`, `.js`, `.json`, `.py`, `.sql`, `.ts`).
+* **Noise reduction**: automatically ignores directories that rarely provide useful context (`.git`, `.vs`, `.vscode`, `node_modules`, `bin`, `obj`, `build`, `dist`, `platform`).
+* **Custom ignore rules**: add your own relative paths directly through the interface.
+* **One-click clipboard export**: every extracted file gets a clear header and the result is copied to your clipboard automatically.
 
-A simple and intuitive desktop GUI for selecting projects and configuring extraction rules.
-
-### Smart File Filtering
-
-Built-in support for common development file types:
-
-```text
-.cs  .css  .html  .js
-.json  .py  .sql  .ts
-```
-
-### Noise Reduction
-
-Automatically ignores common directories that rarely provide useful context:
-
-```text
-.git
-.vs
-.vscode
-node_modules
-bin
-obj
-build
-dist
-platform
-```
-
-### Custom Ignore Rules
-
-Add your own relative paths directly through the interface.
-
-### One-Click Clipboard Export
-
-Extracted files are formatted using clear file headers:
+Example of the file header used in the output:
 
 ```text
 // ==== path/to/file ====
 ```
 
-The resulting output is automatically copied to your clipboard.
 
-
-## 🛠 Installation
+## 🛠 Getting Started
 
 ### Clone the Repository
 
@@ -82,7 +51,7 @@ pip install -r requirements.txt
 ```
 
 
-## ▶️ Running the Application
+### Run the Application
 
 Launch the application with:
 
@@ -103,7 +72,7 @@ pip install -r requirements.txt
 ```
 
 
-## 🖥 Example Workflow
+## 🖥 Usage
 
 1. Select a project folder
 2. Choose which file extensions to include
@@ -112,13 +81,15 @@ pip install -r requirements.txt
 5. Paste the generated output into your AI assistant, documentation, or notes
 
 
-## 🎨 Built with Kroma
+## 🎨 Architecture
+
+### Built with Kroma
 
 The user interface is powered by **Kroma**, an object-oriented GUI framework built on top of Tkinter.
 
 Kroma simplifies desktop application development by providing a cleaner and more expressive API for creating windows, widgets, layouts, and event-driven interfaces.
 
-### Kroma Highlights
+#### Kroma Highlights
 
 * Object-oriented architecture
 * Simplified widget management
